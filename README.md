@@ -3,7 +3,7 @@
 </div>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/brunogalvagni" target="_blank">
+  <a href="https://www.linkedin.com/in/bruno-galvagni/" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
   <a href="mailto:bruno.galvagni21@gmail.com">
@@ -48,9 +48,8 @@ Comecei na engenharia de qualidade e automação em ambientes de alta escala (e-
 **Dados, Cloud & Infraestrutura**
 <p>
   <img src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
-  <img src="https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB" />
   <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
-  <img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white" alt="AWS" />
+  <img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white" alt="AWS" />
   <img src="https://img.shields.io/badge/Jenkins-D24939?style=for-the-badge&logo=jenkins&logoColor=white" alt="Jenkins" />
   <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux" />
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
@@ -69,6 +68,10 @@ Comecei na engenharia de qualidade e automação em ambientes de alta escala (e-
 ### 📊 Estatísticas no GitHub
 
 <div align="center">
-  <img height="175em" src="https://github-readme-stats.vercel.app/api?username=Brunog21&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true" alt="GitHub Stats" />
-  <img height="175em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Brunog21&layout=compact&langs_count=8&theme=tokyonight&hide_border=true" alt="Top Languages" />
+  <img height="175em" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Brunog21&theme=tokyonight" alt="Profile Details" />
+</div>
+
+<div align="center">
+  <img height="175em" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Brunog21&theme=tokyonight" alt="Repos per Language" />
+  <img height="175em" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Brunog21&theme=tokyonight" alt="GitHub Stats" />
 </div>
